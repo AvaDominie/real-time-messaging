@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+message SimpleMessage {
+    string user_id = 1;       // Who sent the message
+    string message_type = 2;  // "chat", "buy", "click", etc.
+    string content = 3;       // The actual message
+    int64 timestamp = 4;      // When it was sent (Unix timestamp)
+}
